@@ -544,7 +544,7 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   .mcard{margin-top:40px;padding:32px 34px 30px}
   .mcard-h{font-size:28px}
   .mcard-sub{font-size:15px}
-  .mcard-list{grid-template-columns:1fr 1fr;column-gap:36px}
+  .mcard-list{display:grid;grid-template-columns:1fr 1fr;column-gap:36px}
   .mcard-cta{display:inline-flex;min-width:280px;padding:0 28px}
 
   .steps{gap:12px}

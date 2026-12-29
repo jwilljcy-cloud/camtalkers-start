@@ -180,6 +180,17 @@ def load_posts() -> list[dict]:
     return posts
 
 
+VERIFICATION_META_RE = re.compile(
+    r'<meta name="(?:google|naver)-site-verification"[^>]*>\s*'
+)
+
+
+def strip_verification_meta(html_text: str) -> str:
+    """홈페이지 <head>의 검색엔진 소유확인 메타태그는 금지어 검사에서 제외한다.
+    (칼럼 본문·목록 등 나머지 산출물에는 계속 금지어로 적용)"""
+    return VERIFICATION_META_RE.sub("", html_text)
+
+
 def check_forbidden(label: str, text: str) -> list[str]:
     hits: list[str] = []
     for term in FORBIDDEN_TERMS:
@@ -763,7 +774,7 @@ def main() -> int:
     template_archive = (TEMPLATES / "archive.html").read_text(encoding="utf-8")
     article_css = (TEMPLATES / "article.css").read_text(encoding="utf-8")
 
-    errors = check_forbidden("index.html", INDEX_HTML.read_text(encoding="utf-8"))
+    errors = check_forbidden("index.html", strip_verification_meta(INDEX_HTML.read_text(encoding="utf-8")))
     for p in posts:
         errors += check_forbidden(f'columns/md/{p["slug"]}.md', p["md"])
         errors += check_forbidden(f'columns/posts.json ({p["slug"]})', json.dumps(
@@ -785,7 +796,7 @@ def main() -> int:
     archive_page = render_archive(posts, template_archive)
     column_files[COLUMNS_DIR / "index.html"] = archive_page
     errors += check_forbidden("columns/index.html", archive_page)
-    errors += check_forbidden("index.html(생성)", new_home)
+    errors += check_forbidden("index.html(생성)", strip_verification_meta(new_home))
 
     # assets/column.css = 홈페이지 인라인 <style> + 칼럼 전용 스타일
     m = re.search(r"<style>(.*?)</style>", new_home, re.S)

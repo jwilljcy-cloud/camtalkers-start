@@ -4,7 +4,7 @@
 기존 `camtalkers.co.kr`와 김여름 팀장 사이트(`yeoreum.camtalkers.co.kr`), 기존 저장소는 전혀 건드리지 않습니다.
 
 - 라이브(예정): <https://start.camtalkers.co.kr/> (커스텀 도메인 · CNAME → `jwilljcy-cloud.github.io`)
-- 연락처: 카카오톡 **hi2225** · 전화 **010-6387-7285** · 오픈채팅 <https://open.kakao.com/o/sM4E7FYi> · 카카오채널 <http://pf.kakao.com/_NKDxjn>
+- 연락처: 카카오톡 **hi2225** · 전화 **010-6387-7285** · 오픈채팅 <https://open.kakao.com/o/sM4E7FYi> · 카카오채널 <https://pf.kakao.com/_NKDxjn>
 - 공식 가입 링크: <https://link.camtalk.kr/gg/happy> (버튼 `href`로만 연결, 화면에 URL 텍스트 없음)
 
 ## 배포 방식 (중요)
@@ -97,7 +97,7 @@ CNAME                       (자동 생성) SITE_URL 이 github.io 가 아니면
 - 실적: 2023~2026년 **4년 연속 업계 1위**, 활동 크리에이터 2,000명+, 누적 정산 100억 원+,
   13년 역사의 플랫폼 캠톡, 캠톡 연 매출 220억 원+
 - 시작 3단계: 공식 가입 링크 `https://link.camtalk.kr/gg/happy` → 등록 양식(성함·닉네임·가입전화번호·UID)을 카카오톡 `hi2225` 또는 오픈채팅으로 전송 → 본사 전담팀 확인 후 당일 활동·지급
-- 연락처: 카카오톡 **hi2225** · 전화 **010-6387-7285** · 오픈채팅 **https://open.kakao.com/o/sM4E7FYi** · 카카오채널 **http://pf.kakao.com/_NKDxjn**
+- 연락처: 카카오톡 **hi2225** · 전화 **010-6387-7285** · 오픈채팅 **https://open.kakao.com/o/sM4E7FYi** · 카카오채널 **https://pf.kakao.com/_NKDxjn**
 - 문구: `시작부터 성공까지 함께합니다.` / `수수료 0원! 절대 받지 않습니다.` / `의무 시간 없음 · 위약금 없음 · 언제든 중단 가능` / `※ 실제 수익은 활동 시간·성과·등급에 따라 다릅니다.`
 
 ## 커스텀 도메인 (`start.camtalkers.co.kr`)

@@ -53,7 +53,7 @@ CONTACT_KAKAO = "hi2225"
 CONTACT_PHONE = "010-6387-7285"
 JOIN_URL = "https://link.camtalk.kr/gg/happy"
 OPENCHAT_URL = "https://open.kakao.com/o/sM4E7FYi"
-KAKAO_CHANNEL_URL = "http://pf.kakao.com/_NKDxjn"
+KAKAO_CHANNEL_URL = "https://pf.kakao.com/_NKDxjn"
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,80}$")
@@ -392,7 +392,7 @@ FOOTER = """<footer class="ft">
       <img class="ft-logo" src="../assets/logo.png" alt="CAMTALKERS 공식 로고" width="44" height="44" decoding="async">
       <div class="ft-txt">
         <p>캠톡커즈 · 대표 조한결 · 4년 연속 업계 1위 (2023~2026) · <a href="https://camtalkers.co.kr" target="_blank" rel="noopener">camtalkers.co.kr</a></p>
-        <p class="ft-note">캠톡 공식 1위 채용센터 · 카카오톡 hi2225 · 전화 010-6387-7285 · <a href="https://open.kakao.com/o/sM4E7FYi" target="_blank" rel="noopener">오픈채팅</a> · <a href="http://pf.kakao.com/_NKDxjn" target="_blank" rel="noopener">카카오채널</a></p>
+        <p class="ft-note">캠톡 공식 1위 채용센터 · 카카오톡 hi2225 · 전화 010-6387-7285 · <a href="https://open.kakao.com/o/sM4E7FYi" target="_blank" rel="noopener">오픈채팅</a> · <a href="https://pf.kakao.com/_NKDxjn" target="_blank" rel="noopener">카카오채널</a></p>
       </div>
     </div>
   </div>

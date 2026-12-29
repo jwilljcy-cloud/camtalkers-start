@@ -562,6 +562,27 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 .final-sig .sg{font-size:14px;font-weight:600;letter-spacing:-.02em;color:var(--white-72)}
 .final-btns{display:grid;gap:8px;margin-top:20px}
 
+/* ---------- 카카오채널 소식 배너 (최종 CTA 아래 · 언론 보도 위) ---------- */
+.kch{background:var(--white);padding:30px 0 26px}
+.kch-in{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.kch-card{position:relative;display:flex;flex-direction:column;gap:18px;padding:22px 18px 20px;background:#FFFFFF;border:2px solid var(--ink)}
+.kch-copy{min-width:0}
+.kch-label{display:inline-flex;align-items:center;gap:6px;padding:5px 9px;background:#FEE500;color:#191919;font-family:var(--sans);font-size:12.5px;font-weight:800;line-height:1;letter-spacing:.15em;white-space:nowrap}
+.kch-label .ic{width:14px;height:14px}
+.kch-title{margin-top:12px;font-size:21px;font-weight:800;line-height:1.32;letter-spacing:-.04em;color:var(--ink);text-wrap:balance}
+.kch-desc{margin-top:7px;font-size:14.5px;font-weight:500;line-height:1.68;letter-spacing:-.015em;color:var(--soft)}
+.kch-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:54px;padding:0 16px;background:#FEE500;border:1px solid #191919;color:#191919;font-family:var(--sans);font-size:15.5px;font-weight:800;line-height:1.2;letter-spacing:-.03em;text-decoration:none;white-space:nowrap;transition:transform .12s ease,background-color .15s ease}
+.kch-btn .ic{width:18px;height:18px}
+.kch-btn:hover{background:#F6DC00}
+.kch-btn:active{transform:scale(.985)}
+.kch-btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@media (min-width:900px){
+  .kch{padding:42px 0 38px}
+  .kch-card{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:32px;padding:28px 30px 28px 34px}
+  .kch-title{margin-top:13px;font-size:25px;line-height:1.26}
+  .kch-btn{width:auto;min-width:280px;min-height:56px;padding:0 26px}
+}
+
 /* ---------- 푸터 ---------- */
 .ft{background:var(--white);padding:20px 0 24px;border-top:1px solid var(--hair)}
 .ft-in{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
@@ -1532,6 +1553,25 @@ UID: #으로 시작하는 회원 번호</pre>
       <a class="btn btn-line" href="tel:01063877285">
         <svg class="ic" aria-hidden="true"><use href="#i-phone"></use></svg>
         <span>전화 010-6387-7285</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     KAKAO CHANNEL — 캠톡커즈 소식 받아보기 배너 (최종 CTA 아래 · 언론 보도 위)
+     ============================================================ -->
+<section class="kch" id="kakao-channel" aria-labelledby="kch-title">
+  <div class="kch-in">
+    <div class="kch-card">
+      <div class="kch-copy">
+        <span class="kch-label"><svg class="ic" aria-hidden="true"><use href="#i-chat"></use></svg>KAKAO CHANNEL</span>
+        <h2 class="kch-title" id="kch-title">캠톡커즈 소식을 받아보세요</h2>
+        <p class="kch-desc">중요 공지·이벤트·수익 팁을 카카오채널에서 가장 먼저 받아 보실 수 있습니다.</p>
+      </div>
+      <a class="kch-btn" href="https://pf.kakao.com/_NKDxjn" target="_blank" rel="noopener">
+        <svg class="ic" aria-hidden="true"><use href="#i-chat"></use></svg>
+        <span>카카오채널 추가하기</span>
       </a>
     </div>
   </div>

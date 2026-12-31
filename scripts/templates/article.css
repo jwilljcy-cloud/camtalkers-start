@@ -33,6 +33,7 @@
 .art-toc a:hover{color:var(--red)}
 .art-toc li.toc-sub{padding-left:20px;font-weight:500;font-size:14px;color:var(--muted)}
 .art-toc li.toc-sub::before{content:"–";font-family:var(--sans);font-style:normal;color:var(--hair2)}
+.art-toc li.toc-num::before{content:none;margin:0}
 
 /* 본문 */
 .art-body{padding:26px 0 6px}

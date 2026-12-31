@@ -57,7 +57,8 @@ KAKAO_CHANNEL_URL = "https://pf.kakao.com/_NKDxjn"
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,80}$")
-KINDS = {"COLUMN": "COLUMN", "GUIDE": "GUIDE"}
+KINDS = {"COLUMN": "COLUMN", "GUIDE": "GUIDE", "NOTICE": "NOTICE"}
+SECTION_LABELS = {"COLUMN": "칼럼", "GUIDE": "활동 가이드", "NOTICE": "공지사항"}
 
 # 자동 발행 안전장치: 공개 사이트에 절대 나오면 안 되는 표현
 FORBIDDEN_TERMS = [
@@ -175,8 +176,10 @@ def load_posts() -> list[dict]:
         )
 
     posts.sort(key=lambda x: (x["date"], x["slug"]))  # 오래된 글 → 최신 글
-    for n, p in enumerate(posts, start=1):
-        p["seq"] = n  # 연재 번호 (COLUMN 01, COLUMN 02 …)
+    kind_counts: dict[str, int] = {}
+    for p in posts:
+        kind_counts[p["kind"]] = kind_counts.get(p["kind"], 0) + 1
+        p["seq"] = kind_counts[p["kind"]]  # 종류별 연재 번호 (COLUMN 01, NOTICE 01 …)
     return posts
 
 
@@ -314,7 +317,12 @@ def render_toc(toc: list[dict]) -> str:
         return ""
     lis = []
     for item in toc:
-        cls = ' class="toc-sub"' if item["level"] == 3 else ""
+        classes = []
+        if item["level"] == 3:
+            classes.append("toc-sub")
+        elif re.match(r"^\d+\.\s", item["text"]):
+            classes.append("toc-num")  # 제목에 이미 번호(예: "01.")가 있으면 목차 카운터 숨김
+        cls = f' class="{" ".join(classes)}"' if classes else ""
         lis.append(f'      <li{cls}><a href="#{item["id"]}">{esc(item["text"])}</a></li>')
     return (
         '<nav class="art-toc" aria-label="목차">\n'
@@ -564,7 +572,7 @@ def render_column(post: dict, posts: list[dict], template: str) -> str:
             "datePublished": post["date"],
             "dateModified": post["updated"],
             "inLanguage": "ko-KR",
-            "articleSection": "칼럼" if post["kind"] == "COLUMN" else "활동 가이드",
+            "articleSection": SECTION_LABELS.get(post["kind"], "활동 가이드"),
             "keywords": ", ".join(post["keywords"]),
             "wordCount": len(post["md"].split()),
             "author": {"@id": ORG_ID},
@@ -608,7 +616,7 @@ def render_column(post: dict, posts: list[dict], template: str) -> str:
         "DATE_ISO": post["date"],
         "UPDATED_ISO": post["updated"],
         "DATE_DOT": date_dot(post["date"]),
-        "SECTION": "칼럼" if post["kind"] == "COLUMN" else "활동 가이드",
+        "SECTION": SECTION_LABELS.get(post["kind"], "활동 가이드"),
         "KIND_NO": f'{post["kind"]} {post["seq"]:02d}',
         "TOC": toc_html,
         "BODY": body_html,

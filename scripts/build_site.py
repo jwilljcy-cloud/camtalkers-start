@@ -223,6 +223,8 @@ def _inline(text: str) -> str:
 
     t = LINK_RE.sub(repl_link, t)
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+    # 브랜드 크림슨 선택 강조: ==텍스트== → <span class="em-red">텍스트</span>
+    t = re.sub(r"==(.+?)==", r'<span class="em-red">\1</span>', t)
     return t
 
 
@@ -239,6 +241,7 @@ def render_markdown(md: str) -> tuple[str, list[dict]]:
             not s
             or re.match(r"^#{2,3}\s+", s)
             or s.startswith(">")
+            or s.startswith("!>")
             or s in ("---", "***")
             or re.match(r"^[-*]\s+", s)
             or re.match(r"^\d+\.\s+", s)
@@ -265,6 +268,21 @@ def render_markdown(md: str) -> tuple[str, list[dict]]:
             tag = "h2" if level == 2 else "h3"
             out.append(f'<{tag} id="{hid}">{_inline(text)}</{tag}>')
             i += 1
+            continue
+
+        # 경고 콜아웃: !> 텍스트 → <blockquote class="warn-callout">
+        if line.startswith("!>"):
+            buf_w: list[str] = []
+            while i < n and lines[i].strip().startswith("!>"):
+                content = lines[i].strip()[2:].strip()
+                if content:
+                    buf_w.append(content)
+                i += 1
+            out.append(
+                '<blockquote class="warn-callout">'
+                + "".join(f"<p>{_inline(x)}</p>" for x in buf_w)
+                + "</blockquote>"
+            )
             continue
 
         if line.startswith(">"):

@@ -52,6 +52,13 @@
 .art-body blockquote{margin-left:0;margin-right:0;padding:16px 18px;background:var(--gray);border-left:2px solid var(--red);font-size:15.5px;line-height:1.8;color:var(--ink)}
 .art-body blockquote p{font-size:15.5px;color:var(--ink)}
 .art-body blockquote p + p{margin-top:8px}
+/* 선택 강조 — 브랜드 크림슨(#C71E36) + 굵기만. 형광펜·밑줄 없음 */
+.art-body .em-red{color:var(--red);font-weight:800}
+.art-body h2 .em-red{color:var(--red);font-weight:800}
+/* 경고 콜아웃(!>) — 연한 크림슨 틴트 + 좌측 바 */
+.art-body blockquote.warn-callout{padding:15px 17px;background:#FDF2F4;border-left:3px solid var(--red);font-size:16px;font-weight:700;line-height:1.75;letter-spacing:-.014em;color:var(--ink)}
+.art-body blockquote.warn-callout p{font-size:16px;font-weight:700;line-height:1.75;color:var(--ink)}
+.art-body blockquote.warn-callout .em-red{color:var(--red);font-weight:800}
 .art-body hr{border:0;border-top:1px solid var(--hair);margin:28px 0}
 .art-body a{color:var(--red);font-weight:700;text-decoration:underline;text-underline-offset:3px;word-break:break-all}
 .art-body code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;padding:1px 5px;background:var(--gray);border:1px solid var(--hair)}

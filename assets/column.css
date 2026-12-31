@@ -987,7 +987,7 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 .fold--inner{margin-top:16px}
 .sec-body > .rates.rates--compact:first-child{margin-top:0}
 
-/* 04 대만 · 05 모델 — 피처 카드 */
+/* 05 대만 · 06 모델 — 피처 카드 */
 .featcard{position:relative;min-width:0;display:grid;grid-template-columns:1fr;background:var(--white);border:1px solid var(--hair2);border-top:4px solid var(--red)}
 .featcard-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:#0e0e10}
 .featcard-media img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
@@ -1013,7 +1013,36 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 .featcard--dark .featcard-list strong{color:#FF8494}
 .featcard--dark .featcard-list span{color:var(--white-90)}
 
-/* 06 초간단 3단계 스텝 */
+/* 03 CAMTALK WEEKLY SPOTLIGHT AWARDS 2027–2030 — 다크 럭셔리 밴드 */
+.sec.dark{background:#111113;color:#fff;padding:56px 0}
+.aw-eyebrow{margin:0 0 15px;font-size:11px;font-weight:800;line-height:1.4;letter-spacing:.1em;color:#C71E36;text-transform:uppercase;white-space:nowrap}
+.aw-h{margin:0;font-size:28px;font-weight:800;line-height:1.28;letter-spacing:-.025em;color:#fff;text-wrap:balance}
+.aw-h-2{display:block}
+.aw-h-accent{font-style:normal;font-weight:800;color:#C71E36}
+.aw-sub{margin:14px 0 0;font-size:15px;font-weight:500;line-height:1.72;letter-spacing:-.015em;color:rgba(255,255,255,.72)}
+.aw-chips{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0;padding:0;list-style:none}
+.aw-chip{display:inline-flex;align-items:baseline;gap:5px;padding:8px 13px;border:1px solid rgba(255,255,255,.18);border-radius:999px;font-size:13px;font-weight:600;line-height:1;letter-spacing:-.01em;color:rgba(255,255,255,.92);white-space:nowrap}
+.aw-chip-k{font-size:11px;font-weight:800;letter-spacing:.08em;color:#FF8494}
+.aw-chip-sep{color:rgba(255,255,255,.36)}
+.aw-main{display:grid;gap:8px;margin-top:24px}
+.aw-hero{position:relative;overflow:hidden;display:grid;gap:2px;padding:20px 20px 19px;background:linear-gradient(135deg,#D8263F 0%,#C71E36 58%,#A2162B 100%);color:#fff}
+.aw-hero::after{content:"";position:absolute;right:-46px;top:-46px;width:168px;height:168px;border:1px solid rgba(255,255,255,.22);border-radius:50%;pointer-events:none}
+.aw-hero-k{position:relative;z-index:1;font-size:12.5px;font-weight:800;letter-spacing:.14em;color:rgba(255,255,255,.86)}
+.aw-hero-v{position:relative;z-index:1;font-family:var(--sans);font-variant-numeric:tabular-nums;font-size:54px;font-weight:800;line-height:1.04;letter-spacing:-.035em;white-space:nowrap}
+.aw-hero-s{position:relative;z-index:1;margin-top:6px;font-size:14px;font-weight:600;line-height:1.5;letter-spacing:-.012em;color:rgba(255,255,255,.9)}
+.aw-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0;padding:0}
+.aw-card{display:grid;grid-template-rows:auto auto;align-content:start;gap:5px;min-width:0;padding:15px 14px 15px;background:#19191D;border:1px solid rgba(255,255,255,.12)}
+.aw-card dt{grid-row:2;min-width:0;font-size:13px;font-weight:600;line-height:1.4;letter-spacing:-.01em;color:rgba(255,255,255,.62)}
+.aw-card dd{grid-row:1;min-width:0;font-family:var(--sans);font-variant-numeric:tabular-nums;font-weight:800;font-size:25px;line-height:1.12;letter-spacing:-.025em;color:#fff;white-space:nowrap}
+.aw-foot{margin-top:10px}
+.aw-cta{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 18px;border:1px solid rgba(255,255,255,.32);background:transparent;color:#fff;font-size:15px;font-weight:800;line-height:1.2;letter-spacing:-.015em;text-decoration:none;white-space:nowrap;transition:background-color .15s ease,border-color .15s ease,transform .12s ease}
+.aw-cta .ic{width:16px;height:16px}
+.aw-cta:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.5)}
+.aw-cta:active{transform:scale(.985)}
+.aw-cta:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.aw-note{margin:12px 0 0;font-size:12.5px;font-weight:500;line-height:1.6;letter-spacing:-.005em;color:rgba(255,255,255,.52)}
+
+/* 07 초간단 3단계 스텝 */
 .steps-simple{display:grid;border-top:2px solid var(--ink);border-bottom:1px solid var(--hair)}
 .step-simple{display:flex;align-items:center;gap:14px;min-width:0;padding:18px 2px;border-bottom:1px solid var(--hair)}
 .step-simple:last-child{border-bottom:0}
@@ -1043,6 +1072,27 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   .start-cta{display:flex;align-items:stretch;gap:10px;margin-top:24px}
   .start-cta .btn{width:auto;min-width:300px;padding:0 28px}
   .start-link{min-height:56px;padding:0 24px}
+
+  /* 03 CAMTALK WEEKLY SPOTLIGHT AWARDS 2027–2030 — 데스크톱 */
+  .sec.dark{padding:96px 0}
+  .aw-head{max-width:860px}
+  .aw-eyebrow{font-size:13px;letter-spacing:.16em;margin-bottom:18px;white-space:normal}
+  .aw-h{font-size:44px;line-height:1.22}
+  .aw-sub{max-width:660px;font-size:16px;margin-top:16px}
+  .aw-chips{gap:8px;margin-top:20px}
+  .aw-chip{padding:9px 16px;font-size:13.5px}
+  .aw-main{grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:12px;align-items:stretch;margin-top:36px}
+  .aw-hero{padding:34px 34px 32px;align-content:center}
+  .aw-hero-k{font-size:13.5px}
+  .aw-hero-v{font-size:84px;margin-top:6px}
+  .aw-hero-s{font-size:15.5px;margin-top:10px}
+  .aw-grid{gap:12px}
+  .aw-card{padding:22px 22px 21px;gap:6px}
+  .aw-card dd{font-size:34px}
+  .aw-card dt{font-size:14px}
+  .aw-foot{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:18px}
+  .aw-cta{display:inline-flex;min-width:280px;min-height:54px;padding:0 26px}
+  .aw-note{flex:1;min-width:280px;margin:0;font-size:13px}
 }
 
 /* ============================================================

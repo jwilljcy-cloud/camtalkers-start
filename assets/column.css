@@ -1005,6 +1005,72 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 }
 
 /* ============================================================
+   7 챕터 분리 — 밴드 교차 · 넉넉한 여백 · 새 섹션(수익/대만/모델/시작)
+   ============================================================ */
+.sec{padding:48px 0}
+.sec.white{background:var(--white)}
+.fold--inner{margin-top:16px}
+.sec-body > .rates.rates--compact:first-child{margin-top:0}
+
+/* 04 대만 · 05 모델 — 피처 카드 */
+.featcard{position:relative;min-width:0;display:grid;grid-template-columns:1fr;background:var(--white);border:1px solid var(--hair2);border-top:4px solid var(--red)}
+.featcard-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:#0e0e10}
+.featcard-media img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.featcard-body{min-width:0;padding:20px 17px 18px}
+.featcard-eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--serif);font-style:italic;font-size:12.5px;letter-spacing:.16em;line-height:1;color:var(--red)}
+.featcard-eyebrow::before{content:"";width:18px;height:1px;background:var(--red);flex:none}
+.featcard-h{margin-top:10px;font-size:22px;font-weight:800;line-height:1.3;letter-spacing:-.022em;color:var(--ink);text-wrap:balance}
+.featcard-list{margin:15px 0 0;padding:0;list-style:none;border-top:1px solid var(--ink)}
+.featcard-list li{display:grid;gap:2px;padding:10px 0;border-bottom:1px solid var(--hair)}
+.featcard-list strong{font-size:12.5px;font-weight:800;line-height:1.4;letter-spacing:.02em;color:var(--red)}
+.featcard-list span{font-size:15px;font-weight:600;line-height:1.55;letter-spacing:-.015em;color:var(--ink)}
+.featcard-cta{display:flex;align-items:center;justify-content:center;gap:8px;min-height:54px;margin-top:15px;padding:0 16px;background:var(--red);color:#fff;font-size:15.5px;font-weight:800;line-height:1.2;letter-spacing:-.02em;text-align:center;text-decoration:none;transition:transform .12s ease}
+.featcard-cta .ic{width:17px;height:17px}
+.featcard-cta:active{transform:scale(.985)}
+
+.featcard--dark{background:var(--ink);border-color:var(--ink);border-top-color:var(--red);color:#fff}
+.featcard--dark .featcard-media{background:#0e0e10}
+.featcard--dark .featcard-h{color:#fff}
+.featcard--dark .featcard-eyebrow{color:var(--white-72)}
+.featcard--dark .featcard-eyebrow::before{background:var(--red)}
+.featcard--dark .featcard-list{border-top-color:var(--white-16)}
+.featcard--dark .featcard-list li{border-bottom-color:var(--white-16)}
+.featcard--dark .featcard-list strong{color:#FF8494}
+.featcard--dark .featcard-list span{color:var(--white-90)}
+
+/* 06 초간단 3단계 스텝 */
+.steps-simple{display:grid;border-top:2px solid var(--ink);border-bottom:1px solid var(--hair)}
+.step-simple{display:flex;align-items:center;gap:14px;min-width:0;padding:18px 2px;border-bottom:1px solid var(--hair)}
+.step-simple:last-child{border-bottom:0}
+.step-simple-no{flex:none;font-family:var(--serif);font-style:italic;font-size:17px;line-height:1;letter-spacing:.01em;color:var(--red)}
+.step-simple-t{min-width:0;font-size:19px;font-weight:800;line-height:1.3;letter-spacing:-.025em;color:var(--ink)}
+.start-cta{display:grid;gap:8px;margin-top:18px}
+.start-link{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:48px;padding:0 10px;border:1px solid var(--ink);background:var(--white);color:var(--ink);font-size:14.5px;font-weight:800;line-height:1.2;letter-spacing:-.015em;text-decoration:none;white-space:nowrap}
+.start-link .ic{width:15px;height:15px}
+
+@media (min-width:900px){
+  .sec{padding:80px 0}
+  .fold--inner{margin-top:20px}
+  .featcard{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr)}
+  .featcard-media{aspect-ratio:auto;height:100%;min-height:440px}
+  .featcard-media img{position:absolute;inset:0}
+  .featcard-body{display:flex;flex-direction:column;justify-content:center;padding:34px 36px 32px}
+  .featcard-h{font-size:29px}
+  .featcard-list{margin-top:18px}
+  .featcard-list li{grid-template-columns:minmax(0,auto) minmax(0,1fr);column-gap:14px;align-items:baseline;padding:11px 0}
+  .featcard-list strong{font-size:13px}
+  .featcard-cta{align-self:flex-start;min-width:300px;min-height:56px;margin-top:20px;padding:0 30px}
+  .steps-simple{grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:2px solid var(--ink)}
+  .step-simple{flex-direction:column;align-items:flex-start;gap:12px;padding:28px 26px 30px;border-bottom:0;border-left:1px solid var(--hair)}
+  .step-simple:first-child{border-left:0;padding-left:0}
+  .step-simple-no{font-size:22px}
+  .step-simple-t{font-size:24px}
+  .start-cta{display:flex;align-items:stretch;gap:10px;margin-top:24px}
+  .start-cta .btn{width:auto;min-width:300px;padding:0 28px}
+  .start-link{min-height:56px;padding:0 24px}
+}
+
+/* ============================================================
    칼럼 상세 · 칼럼 목록 (칼럼 페이지 전용 추가 스타일)
    build_site.py가 홈페이지 <style> 뒤에 이 파일을 이어 붙여 assets/column.css 를 만듭니다.
    ============================================================ */

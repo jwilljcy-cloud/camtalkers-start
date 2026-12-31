@@ -126,9 +126,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .stat dd .unit{font-family:var(--sans);font-size:13px;font-weight:800;letter-spacing:-.01em;margin-left:2px}
 .stat dd .pre{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:-.01em;margin-right:3px}
 .stat dd.red{color:var(--red)}
-.stat.fee dd{color:var(--red)}
-.stat.fee dt{color:var(--ink);font-weight:700}
-.stat.fee dt .hl{color:var(--red);font-weight:800;white-space:nowrap}
+.stat.fee dd,.stat.tax dd{color:var(--red)}
 
 .hero-cta{display:grid;gap:8px;margin-top:16px}
 
@@ -533,13 +531,14 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   .hero-cta{grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
   .hero-cta .btn-main{grid-column:1 / -1}
   .hero-cta .btn{min-height:58px;font-size:16px}
-  .stats{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr) minmax(0,.94fr) minmax(0,1fr);margin-top:26px}
-  .stat{padding:18px 12px 20px 12px;border-bottom:0;border-left:1px solid var(--hair)}
-  .stat:nth-child(even){padding-left:12px}
+  .stats{grid-template-columns:minmax(0,1.14fr) minmax(0,1fr) minmax(0,.94fr) minmax(0,1.06fr);margin-top:26px}
+  .stat{padding:18px 10px 20px 10px;border-bottom:0;border-left:1px solid var(--hair)}
+  .stat:nth-child(even){padding-left:10px}
   .stat:first-child{padding-left:0;border-left:0}
+  .stat:last-child{padding-right:0}
   .stat:nth-last-child(-n+2){border-bottom:0}
   .stat dt{font-size:14px}
-  .stat dd{font-size:clamp(17px,1.62vw,22px)}
+  .stat dd{font-size:clamp(16px,1.62vw,22px)}
   .stat dd .unit{font-size:13px}
   .stat dd .pre{font-size:14px}
 

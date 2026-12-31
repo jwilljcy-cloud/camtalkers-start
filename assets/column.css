@@ -144,6 +144,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .hcamp-body{position:absolute;left:5.8cqw;right:5.8cqw;bottom:14.4cqw;z-index:3}
 .hcamp-eyebrow{display:inline-flex;align-items:center;gap:1.7cqw;margin-bottom:2cqw;font-size:clamp(11px,2.6cqw,12.5px);font-weight:600;letter-spacing:-.01em;line-height:1.2;color:rgba(255,255,255,.92)}
 .hcamp-eyebrow .bar{display:inline-block;width:3.8cqw;height:2px;background:var(--red);flex:none}
+.hcamp-eyebrow .hc-only{color:#FF8494;font-weight:800;letter-spacing:-.01em}
 .hcamp-title{font-size:clamp(25px,7.9cqw,38px);font-weight:700;line-height:1.18;letter-spacing:-.025em;color:#fff;text-wrap:balance}
 .hcamp-title .hc-light{font-weight:400;color:rgba(255,255,255,.92)}
 .hcamp-title .hc-dot{color:var(--red)}
@@ -176,6 +177,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .sec-h .thin{font-weight:600;color:var(--muted)}
 .sec-lede{margin-top:11px;font-size:15px;font-weight:500;line-height:1.7;letter-spacing:-.015em;color:var(--muted)}
 .sec-lede strong{font-weight:800;color:var(--ink)}
+/* ---------- 단독 배지: 오직 캠톡커즈에서만 ---------- */
+.excl-badge{display:inline-flex;align-items:center;gap:7px;margin:0 0 12px;padding:6px 13px 6px 11px;background:var(--red);color:#fff;font-size:13px;font-weight:800;letter-spacing:-.01em;line-height:1.1;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px -8px rgba(199,30,54,.65)}
+.excl-badge::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;flex:none}
+.excl-badge .en{font-family:var(--serif);font-style:italic;font-weight:600;font-size:11px;letter-spacing:.12em;opacity:.92}
+.sec-lede strong.excl-em{color:var(--red);font-weight:800}
 .fine{margin-top:12px;font-size:14px;font-weight:500;line-height:1.6;letter-spacing:-.01em;color:var(--muted)}
 
 /* ---------- 01 세 가지 약속 ---------- */

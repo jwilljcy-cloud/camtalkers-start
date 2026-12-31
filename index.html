@@ -317,6 +317,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .hcamp-body{position:absolute;left:5.8cqw;right:5.8cqw;bottom:14.4cqw;z-index:3}
 .hcamp-eyebrow{display:inline-flex;align-items:center;gap:1.7cqw;margin-bottom:2cqw;font-size:clamp(11px,2.6cqw,12.5px);font-weight:600;letter-spacing:-.01em;line-height:1.2;color:rgba(255,255,255,.92)}
 .hcamp-eyebrow .bar{display:inline-block;width:3.8cqw;height:2px;background:var(--red);flex:none}
+.hcamp-eyebrow .hc-only{color:#FF8494;font-weight:800;letter-spacing:-.01em}
 .hcamp-title{font-size:clamp(25px,7.9cqw,38px);font-weight:700;line-height:1.18;letter-spacing:-.025em;color:#fff;text-wrap:balance}
 .hcamp-title .hc-light{font-weight:400;color:rgba(255,255,255,.92)}
 .hcamp-title .hc-dot{color:var(--red)}
@@ -349,6 +350,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .sec-h .thin{font-weight:600;color:var(--muted)}
 .sec-lede{margin-top:11px;font-size:15px;font-weight:500;line-height:1.7;letter-spacing:-.015em;color:var(--muted)}
 .sec-lede strong{font-weight:800;color:var(--ink)}
+/* ---------- 단독 배지: 오직 캠톡커즈에서만 ---------- */
+.excl-badge{display:inline-flex;align-items:center;gap:7px;margin:0 0 12px;padding:6px 13px 6px 11px;background:var(--red);color:#fff;font-size:13px;font-weight:800;letter-spacing:-.01em;line-height:1.1;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px -8px rgba(199,30,54,.65)}
+.excl-badge::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;flex:none}
+.excl-badge .en{font-family:var(--serif);font-style:italic;font-weight:600;font-size:11px;letter-spacing:.12em;opacity:.92}
+.sec-lede strong.excl-em{color:var(--red);font-weight:800}
 .fine{margin-top:12px;font-size:14px;font-weight:500;line-height:1.6;letter-spacing:-.01em;color:var(--muted)}
 
 /* ---------- 01 세 가지 약속 ---------- */
@@ -1339,7 +1345,7 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
               <div class="hcamp-scrim-top" aria-hidden="true"></div>
               <div class="hcamp-scrim-bot" aria-hidden="true"></div>
               <div class="hcamp-body">
-                <p class="hcamp-eyebrow"><span class="bar" aria-hidden="true"></span>TAIWAN · 2027.04</p>
+                <p class="hcamp-eyebrow"><span class="bar" aria-hidden="true"></span><span><strong class="hc-only">오직 캠톡커즈에서만</strong> · TAIWAN · 2027.04</span></p>
                 <h2 class="hcamp-title"><span class="hc-light">대만 프로젝트,</span><br>참가자 모집<span class="hc-dot">.</span></h2>
                 <p class="hcamp-sub"><strong>2027년 4월 타이베이 대형 코스프레 행사</strong>에 함께할 크리에이터 모집 · CooMIC 二元創庫 5 (예정)</p>
               </div>
@@ -1349,7 +1355,7 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
               <div class="hcamp-scrim-top" aria-hidden="true"></div>
               <div class="hcamp-scrim-bot" aria-hidden="true"></div>
               <div class="hcamp-body">
-                <p class="hcamp-eyebrow"><span class="bar" aria-hidden="true"></span>MODEL CASTING</p>
+                <p class="hcamp-eyebrow"><span class="bar" aria-hidden="true"></span><span><strong class="hc-only">오직 캠톡커즈에서만</strong> · MODEL CASTING</span></p>
                 <h2 class="hcamp-title"><span class="hc-light">캠톡커즈</span><br>전속 모델 모집<span class="hc-dot">.</span></h2>
                 <p class="hcamp-sub"><strong>브랜드와 함께 빛날 전속 모델</strong> · 화보 · 캠페인 · 해외 프로젝트</p>
               </div>
@@ -1704,8 +1710,9 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   <div class="sec-in two">
     <div class="sec-aside">
       <div class="ch-meta" aria-hidden="true"><span class="ch-no">05</span><span class="ch-line"></span><span class="ch-en">Taiwan Project</span></div>
+      <p class="excl-badge">오직 캠톡커즈에서만 <span class="en">ONLY</span></p>
       <h2 class="sec-h" id="taiwan-title">대만 코스프레<br>참가자 모집</h2>
-      <p class="sec-lede">2027년 4월 타이베이 대형 코스프레 행사에 함께할 크리에이터를 모십니다.</p>
+      <p class="sec-lede">다른 곳에서는 참여할 수 없는 해외 프로젝트 — <strong class="excl-em">오직 캠톡커즈에서만</strong> 가능합니다. 2027년 4월 타이베이 대형 코스프레 행사에 함께할 크리에이터를 모십니다.</p>
     </div>
 
     <div class="sec-body">
@@ -1738,8 +1745,9 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   <div class="sec-in two">
     <div class="sec-aside">
       <div class="ch-meta" aria-hidden="true"><span class="ch-no">06</span><span class="ch-line"></span><span class="ch-en">Model Casting</span></div>
+      <p class="excl-badge">오직 캠톡커즈에서만 <span class="en">ONLY</span></p>
       <h2 class="sec-h" id="model-title">캠톡커즈<br>전속 모델 모집</h2>
-      <p class="sec-lede">크리에이터를 넘어 브랜드·화보 모델까지.</p>
+      <p class="sec-lede">화보·캠페인·해외 프로젝트까지, <strong class="excl-em">오직 캠톡커즈에서만</strong> 가능한 전속 모델 기회입니다.</p>
     </div>
 
     <div class="sec-body">

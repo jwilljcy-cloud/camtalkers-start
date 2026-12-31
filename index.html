@@ -317,7 +317,12 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .hcamp-body{position:absolute;left:5.8cqw;right:5.8cqw;bottom:14.4cqw;z-index:3}
 .hcamp-eyebrow{display:inline-flex;align-items:center;gap:1.7cqw;margin-bottom:2cqw;font-size:clamp(11px,2.6cqw,12.5px);font-weight:600;letter-spacing:-.01em;line-height:1.2;color:rgba(255,255,255,.92)}
 .hcamp-eyebrow .bar{display:inline-block;width:3.8cqw;height:2px;background:var(--red);flex:none}
-.hcamp-eyebrow .hc-only{color:#FF8494;font-weight:800;letter-spacing:-.01em}
+/* 히어로 슬라이드 2·3 — 오직 캠톡커즈에서만 (빨간 pill + 잔잔한 메타 한 줄) */
+.hcamp-excl{display:flex;align-items:center;flex-wrap:wrap;gap:1.4cqw 2.2cqw;margin-bottom:2cqw}
+.hcamp-only{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:#C71E36;color:#fff;font-size:13px;font-weight:800;line-height:1.1;letter-spacing:-.01em;border-radius:999px;white-space:nowrap;box-shadow:0 4px 14px rgba(199,30,54,.38)}
+.hcamp-only::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;flex:none}
+.hcamp-meta{display:inline-flex;align-items:center;gap:1.4cqw;font-size:clamp(11px,2.6cqw,12px);font-weight:600;letter-spacing:.03em;line-height:1.2;color:rgba(255,255,255,.8);white-space:nowrap;font-variant-numeric:tabular-nums}
+.hcamp-meta .bar{display:inline-block;width:3.2cqw;height:2px;background:var(--red);flex:none}
 .hcamp-title{font-size:clamp(25px,7.9cqw,38px);font-weight:700;line-height:1.18;letter-spacing:-.025em;color:#fff;text-wrap:balance}
 .hcamp-title .hc-light{font-weight:400;color:rgba(255,255,255,.92)}
 .hcamp-title .hc-dot{color:var(--red)}
@@ -351,9 +356,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .sec-lede{margin-top:11px;font-size:15px;font-weight:500;line-height:1.7;letter-spacing:-.015em;color:var(--muted)}
 .sec-lede strong{font-weight:800;color:var(--ink)}
 /* ---------- 단독 배지: 오직 캠톡커즈에서만 ---------- */
-.excl-badge{display:inline-flex;align-items:center;gap:7px;margin:0 0 12px;padding:6px 13px 6px 11px;background:var(--red);color:#fff;font-size:13px;font-weight:800;letter-spacing:-.01em;line-height:1.1;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px -8px rgba(199,30,54,.65)}
-.excl-badge::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;flex:none}
-.excl-badge .en{font-family:var(--serif);font-style:italic;font-weight:600;font-size:11px;letter-spacing:.12em;opacity:.92}
+.excl-badge{display:inline-flex;align-items:center;gap:9px;margin:0 0 14px;padding:9px 20px;background:var(--red);color:#fff;font-size:15px;font-weight:800;letter-spacing:-.01em;line-height:1.15;border-radius:999px;white-space:nowrap;box-shadow:0 6px 18px rgba(199,30,54,.22)}
+.excl-badge::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff;flex:none}
+.excl-badge .en{font-family:var(--serif);font-style:italic;font-weight:600;font-size:12.5px;letter-spacing:.12em;opacity:.92}
+@media (min-width:900px){.excl-badge{font-size:16px}}
 .sec-lede strong.excl-em{color:var(--red);font-weight:800}
 .fine{margin-top:12px;font-size:14px;font-weight:500;line-height:1.6;letter-spacing:-.01em;color:var(--muted)}
 
@@ -685,6 +691,13 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   .rate-num{font-size:40px}
   .tbox-h{font-size:18px}
   .bene-grid{grid-template-columns:1fr}
+  .hcamp-only{font-size:11px;padding:4px 10px;gap:5px}
+  .hcamp-only::before{width:5px;height:5px}
+  .hcamp-excl{margin-bottom:1.6cqw}
+  .hcamp-meta{font-size:10px;letter-spacing:0}
+  .hcamp-meta .bar{display:none}
+  .hcamp-title{font-size:23px}
+  .hcamp-sub{font-size:11.5px;line-height:1.45}
 }
 
 /* ============================================================
@@ -1345,7 +1358,7 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
               <div class="hcamp-scrim-top" aria-hidden="true"></div>
               <div class="hcamp-scrim-bot" aria-hidden="true"></div>
               <div class="hcamp-body">
-                <p class="hcamp-eyebrow"><span class="bar" aria-hidden="true"></span><span><strong class="hc-only">오직 캠톡커즈에서만</strong> · TAIWAN · 2027.04</span></p>
+                <p class="hcamp-excl"><span class="hcamp-only">오직 캠톡커즈에서만</span><span class="hcamp-meta"><span class="bar" aria-hidden="true"></span>TAIWAN · 2027.04</span></p>
                 <h2 class="hcamp-title"><span class="hc-light">대만 프로젝트,</span><br>참가자 모집<span class="hc-dot">.</span></h2>
                 <p class="hcamp-sub"><strong>2027년 4월 타이베이 대형 코스프레 행사</strong>에 함께할 크리에이터 모집 · CooMIC 二元創庫 5 (예정)</p>
               </div>
@@ -1355,7 +1368,7 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
               <div class="hcamp-scrim-top" aria-hidden="true"></div>
               <div class="hcamp-scrim-bot" aria-hidden="true"></div>
               <div class="hcamp-body">
-                <p class="hcamp-eyebrow"><span class="bar" aria-hidden="true"></span><span><strong class="hc-only">오직 캠톡커즈에서만</strong> · MODEL CASTING</span></p>
+                <p class="hcamp-excl"><span class="hcamp-only">오직 캠톡커즈에서만</span><span class="hcamp-meta"><span class="bar" aria-hidden="true"></span>MODEL CASTING</span></p>
                 <h2 class="hcamp-title"><span class="hc-light">캠톡커즈</span><br>전속 모델 모집<span class="hc-dot">.</span></h2>
                 <p class="hcamp-sub"><strong>브랜드와 함께 빛날 전속 모델</strong> · 화보 · 캠페인 · 해외 프로젝트</p>
               </div>

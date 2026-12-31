@@ -963,24 +963,8 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 .rate-row dd small{font-family:var(--sans);font-size:13px;font-weight:800;margin-left:2px}
 .rate-row dd.red{color:var(--red)}
 
-/* 02 혜택 + 정산 */
+/* 03 전속 혜택 */
 .sec-body > .bene-grid:first-child{margin-top:0}
-.payout-core{margin-top:16px;padding:17px 16px 14px;background:var(--white);border:1px solid var(--ink);border-top:3px solid var(--ink)}
-.pc-k{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:800;letter-spacing:.08em;line-height:1;color:var(--red)}
-.pc-k .dot{width:6px;height:6px;border-radius:50%;background:var(--red);flex:none}
-.pc-flow{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:6px;margin-top:11px;padding:0 0 13px;border-bottom:1px solid var(--hair)}
-.pc-step{min-width:0}
-.pc-t{display:block;font-variant-numeric:tabular-nums;font-weight:800;font-size:21px;line-height:1.1;letter-spacing:-.015em;color:var(--ink);white-space:nowrap}
-.pc-l{display:block;margin-top:3px;font-size:13px;font-weight:700;line-height:1.35;letter-spacing:-.01em;color:var(--muted)}
-.pc-flow .pay-arrow{display:inline-flex;color:var(--red)}
-.pc-flow .pay-arrow .ic{width:17px;height:17px}
-.pc-list{display:grid;margin-top:2px}
-.pc-row{display:grid;grid-template-columns:94px minmax(0,1fr);align-items:baseline;column-gap:10px;padding:10px 0;border-bottom:1px solid var(--hair)}
-.pc-row:last-child{border-bottom:0;padding-bottom:2px}
-.pc-row dt{font-size:14.5px;font-weight:800;line-height:1.45;letter-spacing:-.02em;color:var(--ink);white-space:nowrap}
-.pc-row dt strong{color:var(--red);font-weight:800}
-.pc-row dd{font-size:13.5px;font-weight:600;line-height:1.5;letter-spacing:-.01em;color:var(--muted)}
-.pc-row dd strong{font-weight:800;color:var(--ink)}
 
 /* 모델 모집 카드 — 컴팩트 */
 .mcard{margin-top:16px;padding:22px 16px 16px}
@@ -1045,11 +1029,6 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   .rate-row{padding:16px 0;border-bottom:0}
   .rate-row + .rate-row{border-left:1px solid var(--hair);padding-left:22px}
   .rate-row dd{font-size:32px}
-  .payout-core{padding:20px 22px 16px}
-  .pc-t{font-size:26px}
-  .pc-row{grid-template-columns:150px minmax(0,1fr);column-gap:16px;padding:11px 0}
-  .pc-row dt{font-size:15px}
-  .pc-row dd{font-size:14px}
   .mcard{margin-top:20px;padding:26px 28px 24px}
   .mcard-h{font-size:24px}
   .mcard-sub{font-size:14.5px}
@@ -1094,9 +1073,6 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 .fold-sum{min-height:48px;padding:6px 2px}
 .facts-fold{margin-top:18px}
 
-.payout-core{margin-top:14px;padding:15px 14px 12px}
-.pc-flow{padding-bottom:11px}
-.pc-row{padding:9px 0}
 .mcard{margin-top:14px;padding:20px 15px 14px}
 .mcard-list{display:grid;grid-template-columns:1fr 1fr;column-gap:14px;margin-top:10px}
 .mcard-list li{padding:8px 0}
@@ -1587,14 +1563,14 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 </section>
 
 <!-- ============================================================
-     03 · 캠톡커즈 전속 혜택 & 정산 (당일 지급 · 수수료 0원 · 세금 전액 지원)
+     03 · 캠톡커즈 전속 혜택 (모든 수익 당일 지급 · 수수료 0원 · 세금 전액 지원)
      ============================================================ -->
 <section class="sec gray" id="benefits" aria-labelledby="bene-title">
   <div class="sec-in two">
     <div class="sec-aside">
-      <div class="ch-meta" aria-hidden="true"><span class="ch-no">03</span><span class="ch-line"></span><span class="ch-en">Benefits &amp; Payout</span></div>
-      <h2 class="sec-h" id="bene-title">캠톡커즈 전속 혜택<br>&amp; 정산</h2>
-      <p class="sec-lede">여섯 가지 전속 지원, 수수료 0원·당일 지급·세금 전액 지원.</p>
+      <div class="ch-meta" aria-hidden="true"><span class="ch-no">03</span><span class="ch-line"></span><span class="ch-en">Exclusive Benefits</span></div>
+      <h2 class="sec-h" id="bene-title">캠톡커즈 전속 혜택</h2>
+      <p class="sec-lede">모든 수익 당일 지급 · 수수료 0원 · 세금 전액 지원.</p>
     </div>
 
     <div class="sec-body">
@@ -1632,19 +1608,6 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
       </ol>
 
       <div class="anchor-alias" id="payout" aria-hidden="true"></div>
-      <div class="payout-core" role="group" aria-label="정산·수수료·세금 핵심 요약">
-        <p class="pc-k"><span class="dot" aria-hidden="true"></span>PAYOUT · FEE 0</p>
-        <div class="pc-flow">
-          <div class="pc-step"><span class="pc-t">09:00</span><span class="pc-l">평일 오전 · 캐시 회수</span></div>
-          <span class="pay-arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow"></use></svg></span>
-          <div class="pc-step"><span class="pc-t">11:00~12:00</span><span class="pc-l">평일 오전 · 자동 입금</span></div>
-        </div>
-        <dl class="pc-list">
-          <div class="pc-row"><dt>당일 지급</dt><dd>모든 수익 당일 입금 · 만 원 단위 정산</dd></div>
-          <div class="pc-row"><dt>수수료 <strong>0원</strong></dt><dd>가입비·교육비·환급 수수료 <strong>단 1원도 없음</strong></dd></div>
-          <div class="pc-row"><dt>세금 전액 지원</dt><dd>본인 추가 부담 없음 · 홈택스에서 납부 내역 확인</dd></div>
-        </dl>
-      </div>
     </div>
   </div>
 </section>
